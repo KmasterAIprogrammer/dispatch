@@ -23,3 +23,5 @@ Open [the app](http://127.0.0.1:8000) or [interactive API docs](http://127.0.0.1
 The GitHub Actions workflow runs checks and uploads preview.png as a workflow artifact. To run the browser check locally with the server running, install Python 3.12 and execute `python -m pip install playwright`, `python -m playwright install chromium` and `python smoke.py`. Browser checks use the default settings and never request real model inference.
 
 Designed for local demos. Keep the server bound to loopback. Apache-2.0 covers the included source. Third-party dependencies and models retain their own terms.
+
+p.s. set "PIP_CONFIG_FILE=NUL" && set "PIP_EXTRA_INDEX_URL=" && python -m pip install --index-url https://pypi.org/simple -r requirements.txt && python -m unittest -v && python -m uvicorn app:app --reload
