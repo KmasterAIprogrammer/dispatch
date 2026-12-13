@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dispatch · Inbox automation</title>
+  <link rel="stylesheet" href="/ui/style.css">
+  <script defer src="/ui/common.js"></script>
+  <script defer src="/ui/app.js"></script>
+</head>
+<body style="--ink:#933d22">
+<main>
+  <header><strong>Dispatch</strong><small>● Local workspace</small></header>
+  <section>
+    <small>Inbox automation</small>
+    <h1>Review a request.</h1>
+    <form id="form">
+      
+      <div class="row">
+        <input id="q" aria-label="Request" type="text" name="q" value="Please quote 3 chairs" maxlength="1000" required>
+        <button id="submit">Route →</button>
+      </div>
+      <nav aria-label="Examples"><button type="button">Please quote 3 chairs</button><button type="button">Quote 20 lamps</button><button type="button">Where is my order?</button><button type="button">Refund please</button></nav>
+    </form>
+  </section>
+  <div role="status" id="status">Choose an example or enter a request.</div>
+  <div id="results" aria-live="polite"></div>
+</main>
+</body>
+</html>
