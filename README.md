@@ -24,4 +24,5 @@ The GitHub Actions workflow runs checks and uploads preview.png as a workflow ar
 
 Designed for local demos. Keep the server bound to loopback. Apache-2.0 covers the included source. Third-party dependencies and models retain their own terms.
 
-p.s. set "PIP_CONFIG_FILE=NUL" && set "PIP_EXTRA_INDEX_URL=" && python -m pip install --index-url https://pypi.org/simple -r requirements.txt && python -m unittest -v && python -m uvicorn app:app --reload
+- Fixed installing with custom env (in local folder):
+set "PIP_CONFIG_FILE=nul" && set "PIP_EXTRA_INDEX_URL=" && set "PIP_INDEX_URL=" && python -m pip install --retries 0 -r requirements.txt && python -m unittest -v && python -m uvicorn app:app --reload
